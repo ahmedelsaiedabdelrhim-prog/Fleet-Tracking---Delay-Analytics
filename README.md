@@ -4,9 +4,7 @@ An end-to-end **Power BI** analytics project examining delivery truck trip perfo
 
 > **Dashboard Preview**
 
-![> `!\[Assets/dashboard-preview.png)`](dashboard-preview.png)
-
-## Project Overview
+<img src="Assets/dashboard-preview.png" alt="Dashboard Preview" width="100%">## Project Overview
 
 In fleet operations, raw on-time delivery numbers can be misleading when untracked trips (`No GPS / Unknown`) are silently counted as "On Time" by default. This project models **6,880 truck trips** from a public 3PL logistics dataset to uncover **true delay rates**, **GPS provider reliability**, **high-delay corridors**, and **route distance anomalies** — structured as a clean Star Schema for interactive executive reporting.
 
